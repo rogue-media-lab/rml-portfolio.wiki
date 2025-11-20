@@ -4,4 +4,4 @@ This project is both my showcase and platform for the lab. This projects is not 
 
 ## Getting Started
 
-- [Project Architecture Overview](architecture.md)
+- [Project Architecture Overview](architecture)
