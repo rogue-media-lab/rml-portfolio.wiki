@@ -5,7 +5,7 @@ The RML home view is set up differently than Rails convention. The project neede
 The main root includes it's header. This is different than some of the others because this view uses turbo frames and had no need for the header to be shown on other views. It is rendered as a partial which does follow Rails convention.
 
 ## Info Links
-Under the header is the information section. The left side is a turbo frame called "*info*". It includes the RML intro image on load. This image can be returned to by clicking the name in the header. The right side bar contains links that drive the turbo frame. These links are generated from a helper in "*app/helpers/sidebar_helper.rb*". These follow Rails convention.
+Under the header is the information section. The left side is a turbo frame called "*info*". It includes the RML intro image on load. This image can be returned to by clicking the name in the header. The right side bar contains links that drive the turbo frame. These links are generated from a helper in "*app/helpers/sidebar_helper.rb*". This provides that React feel without the overhead. These frames are built on the server side and shipped to the view. These follow Rails convention.
 
 ## Featured Projects
 This section renders a partial that loops over the featured projects to display them. This follows Rails convention.
