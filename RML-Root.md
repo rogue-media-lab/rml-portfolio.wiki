@@ -1,4 +1,7 @@
 # Rogue Media Lab - Root
+
+![Home screen for Rogue Media Lab](public/Screenshot%20from%202025-11-09%2008-59-33.png)
+
 The RML home view is set up differently than Rails convention. The project needed to handle separate roots for various sub projects. Featured projects needed to feel like you were stepping from the portfolio, into a new site / app, while never actually leaving the portfolio. This being the case then these roots needed there own separate navigation.
 
 ## Header
