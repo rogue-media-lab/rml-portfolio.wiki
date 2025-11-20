@@ -1,5 +1,6 @@
 **Rogue Media Lab**
-- [Home](home)
+- [Wiki Home](home)
+- [App Root](Rogue Media Lab - Root)
 
 **Getting Started**
 
