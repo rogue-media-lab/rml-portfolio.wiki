@@ -1,0 +1,7 @@
+# Welcome to Rogue Media Lab Wiki!
+
+This project is both my showcase and platform for the lab. This projects is not like others I have seen. It includes various featured sub projects that are designed to feel separate from the main portfolio. The main portfolio provides information while the feature projects are the shiny functionality pulled from those projects in progress.
+
+## Getting Started
+
+- [Project Architecture Overview](architecture.md)
