@@ -4,4 +4,7 @@ This project is both my showcase and platform for the lab. This projects is not 
 
 ## Getting Started
 
+- [How to set up the development environment](development-setup)
+- [Notes on Production set up](production-setup)
+- [Coding Standards](coding-standards)
 - [Project Architecture Overview](architecture)

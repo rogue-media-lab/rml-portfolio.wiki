@@ -1,4 +1,4 @@
-**Rogue Media Lab - Layout**
+# Rogue Media Lab - Layout
 
 The "*app/views/layout*" is very similar to React in that this is the main page that gets rendered when the app is built. The ruby *`<%= yield =>`* tag will show those pages created when called by the route.
 

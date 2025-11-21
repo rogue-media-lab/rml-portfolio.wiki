@@ -6,6 +6,12 @@ This project is built using Rails 8 with PostgreSQL for the database and Tailwin
 - Ruby 3.3.7
 - Tailwind CSS
 - PostgreSQL
+
+## Additional
+- FFMPEG
+- LibVips
+- Node v22
+
 ## Feature Gems
 This project uses Devise for authentication for the admin. Plans to include clients and users. Nokogiri is used in the Table of Contents service built for the blog. Ransack, Friendly ID, and Meta Tags are used in various projects but were primarily for the blog.
 - Devise
@@ -13,6 +19,7 @@ This project uses Devise for authentication for the admin. Plans to include clie
 - Ransack
 - meta-tags
 - Friendly-id
+
 # Storage
 Production will save images, videos, and audio files to S3 to cut costs from storing in the Heroku PG Database.
 - AWS S3
