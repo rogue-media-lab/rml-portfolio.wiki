@@ -9,7 +9,7 @@
 - [Production Notes](production-setup)
 
 **App Layout**
-	- **Application**
-		- [App Layout (View )](RML-Layout)
-		- [App Layout ( Controller )][app-controller]
+* **Application
+	* [App Layout (View )](RML-Layout)
+	* [App Layout ( Controller )][app-controller]
 - [App Root](RML-Root)
