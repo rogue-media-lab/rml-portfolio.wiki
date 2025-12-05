@@ -11,5 +11,5 @@
 **App Layout**
 * **Application**
 	* [App Layout (View )](RML-Layout)
-	* [App Layout ( Controller )][app-controller]
+	* [App Layout ( Controller )](app-controller)
 - [App Root](RML-Root)
