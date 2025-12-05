@@ -12,4 +12,6 @@
 * **Application**
 	* [App Layout (View )](RML-Layout)
 	* [App Layout ( Controller )](app-controller)
-- [App Root](RML-Root)
+- **App Root**
+	- [App Root ( View )](RML-Root)
+	- [App Root (Controller )](static-pages-index)
