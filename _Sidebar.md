@@ -8,6 +8,8 @@
 - [Development Notes](development-setup)
 - [Production Notes](production-setup)
 
-**App Structure**
-- [App Layout](RML-Layout)
+**App Layout**
+	**Application**
+		- [App Layout (View )](RML-Layout)
+		- [App Layout ( Controller )][app-controller]
 - [App Root](RML-Root)
