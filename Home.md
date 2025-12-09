@@ -9,3 +9,11 @@ This project is both my showcase and platform for the lab. This projects is not 
 - [Notes on the Production set up](production-setup)
 - [Coding Standards](coding-standards)
 - [Project Architecture Overview](architecture)
+
+## Blog
+
+- [Blog Overview](Blog-Overview-and-Architecture)
+
+## Zuke Music Player
+
+- [Zuke Overview](Zuke-Player-Overview-and-Architecture)

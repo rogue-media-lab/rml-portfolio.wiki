@@ -1,6 +1,6 @@
 # Blog: Overview & Architecture
 
-The blog is a key feature of the RML Portfolio, providing a platform for publishing articles and sharing information. It includes a public-facing interface for reading posts and a comprehensive admin area for content management.
+The blog is a key feature of the RML Portfolio, providing a platform for publishing articles and sharing information. It includes a public-facing interface for reading posts, [Backend](Blog-Backend-Implementation) and a comprehensive admin area for content management, [Admin](Blog-Admin-and-Content-Management).
 
 ## Key Features
 

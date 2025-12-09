@@ -4,11 +4,13 @@ The Zuke player is a modern, component-based audio player built into the RML Por
 
 ## High-Level Architecture
 
+Music focuses on a track or the song. Managed CRUD actions through the [Admin Dashboard](Blog-Admin-Content-Management).
+
 The Zuke player follows a sophisticated architecture that leverages the strengths of Ruby on Rails for the backend and Stimulus for a reactive, event-driven frontend. The key principles are:
 
 - **Decoupled Components:** The player is not a single monolithic block. It is composed of several independent components (Stimulus controllers) that communicate through a custom event system. This makes the system easier to maintain and extend.
-- **Backend-Driven Data:** The Rails backend is the single source of truth for all song data. It serves this data as a JSON payload to the frontend.
-- **Reactive Frontend:** The frontend is built with Stimulus and doesn't require a heavy client-side framework. It reacts to user interactions and custom events to update the UI.
+- **[Backend-Driven Data](Zuke-Player-Backend-Implementation):** The Rails backend is the single source of truth for all song data. It serves this data as a JSON payload to the frontend.
+- **[Reactive Frontend](Zuke-Player-Frontend-Implemention):** The frontend is built with Stimulus and doesn't require a heavy client-side framework. It reacts to user interactions and custom events to update the UI.
 - **Seamless Page Updates:** Turbo Frames are used to update specific parts of the player without requiring a full page reload, providing a smoother user experience.
 
 ### Architectural Diagram
